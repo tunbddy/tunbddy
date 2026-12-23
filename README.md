@@ -7,14 +7,9 @@
 
 ### [NEXUS ↗](https://github.com/tunbddy/web) · 科技与 AI 导航
 
-我把 **52 个站点** 分成了 AI 工具、硬件、软件和开发资源四类。忘了网站名？试试搜 `GPU` 或 `代码托管`。
+这里收录了 **52 个站点**，涵盖 AI 工具、硬件、软件和开发资源。选一关，查看对应源码。
 
-<p><picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/nexus.png">
-  <img src="./assets/nexus.gif" alt="NEXUS 操作演示，选择开发者资源，切换到紧凑列表，搜索 React 并找到官网" width="100%">
-</picture></p>
-
-[站点清单](https://github.com/tunbddy/web/blob/main/src/data/sites.js) · [搜索逻辑](https://github.com/tunbddy/web/blob/main/src/components/Sites.jsx) · [视图开关](https://github.com/tunbddy/web/blob/main/src/components/reactbits/SquishSwitch.jsx)
+<p align="center"><img src="./assets/stage-select.png" width="99%" alt="选择关卡"><br><a href="https://github.com/tunbddy/web/blob/main/src/data/sites.js"><img src="./assets/stage-index.png" alt="第 1 关 · 站点清单" width="33%"></a><a href="https://github.com/tunbddy/web/blob/main/src/components/Sites.jsx"><img src="./assets/stage-search.png" alt="第 2 关 · 搜索逻辑" width="33%"></a><a href="https://github.com/tunbddy/web/blob/main/src/components/reactbits/SquishSwitch.jsx"><img src="./assets/stage-switch.png" alt="第 3 关 · 视图开关" width="33%"></a></p>
 
 <p>
   <a href="https://github.com/tunbddy/web/blob/main/src/data/sites.js"><img src="./assets/javascript.png" alt="JavaScript" height="30"></a>
