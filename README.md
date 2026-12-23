@@ -1,6 +1,6 @@
 <p><picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/nyxel-banner.png">
-  <img src="./assets/nyxel-banner.gif" alt="NYXEL · AI 应用与智能体开发 · 像素夜行者站在月光下的天台，流星划过城市上空" width="100%">
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/nyxel-ai.png">
+  <img src="./assets/nyxel-ai.gif" alt="NYXEL · AI 应用与智能体开发 · 像素夜行者站在月光下的天台，流星划过城市上空" width="100%">
 </picture></p>
 
 我是 **NYXEL**，主攻 **AI 应用与智能体开发**。
