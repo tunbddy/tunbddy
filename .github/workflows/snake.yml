@@ -1,0 +1,37 @@
+name: Refresh contribution snake
+on:
+  schedule:
+    - cron: '23 0 1 * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: nyxel-calendar
+  cancel-in-progress: false
+
+jobs:
+  render:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+      - name: Render public contribution grid
+        run: python3 scripts/snake.py "$RUNNER_TEMP/snake"
+      - name: Publish only generated images
+        run: |
+          set -euo pipefail
+          if git ls-remote --exit-code --heads origin calendar > /dev/null; then
+            git fetch --depth=1 origin refs/heads/calendar:refs/remotes/origin/calendar
+            git switch -c calendar origin/calendar
+          else
+            git switch --orphan calendar
+          fi
+          cp "$RUNNER_TEMP"/snake/*.svg .
+          git add -- light.svg dark.svg light-still.svg dark-still.svg
+          if ! git diff --cached --quiet; then
+            git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m 'Refresh public contribution calendar'
+            git push origin HEAD:refs/heads/calendar
+          fi
